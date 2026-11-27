@@ -75,6 +75,22 @@
       "contributor": { "name": "Kelsey Kerce", "role": "Ideated & built by", "badge": "Guest build" },
       "url": "https://ledger.secondninelabs.com",
       "featured": false
+    },
+    {
+      "id": "coupa-troopa-suite",
+      "title": "Coupa Troopa Suite",
+      "client": "Everstory Partners IT",
+      "year": "2026",
+      "tagline": "Scattered Coupa admin scripts, replaced by one local app with built-in safety checks — 961 changes in Prod across three weeks, zero failed writes.",
+      "tags": ["Coupa automation", "Internal tools", "Spend management"],
+      "cover": "assets/images/coupa-troopa-suite.svg",
+      "images": [
+        "assets/images/coupa-troopa-suite.svg"
+      ],
+      "description": "Routine Coupa maintenance at Everstory had been handled by a scattered set of scripts — one for reopening purchase orders, another for clearing a P-Card approval backlog, more for standing up new locations and fixing approval chains. Each lived in its own folder with its own quirks, and depended on whoever wrote it remembering how to run it safely. The Coupa Troopa Suite brings that repeatable work into one local web app anyone on the team can run. Six tools — approval-chain reconciliation, bulk PO reopening, new-location setup, home-location fill, P-Card approval bypass, and test-data generation — share one safety model: a preview before anything is written, a typed confirmation word for Prod changes, a re-read of Coupa after every write instead of trusting the response, a login scoped to only the permissions each tool needs, and one shared activity log that Coupa doesn't keep on its own.",
+      "outcome": "In its first three weeks in production the suite made 961 corrections and new records across 19 Prod runs, with zero failed writes — hundreds of users given a home location so their P-Card invoices route correctly, approver fields realigned to the org chart, soft-closed POs reopened, and dozens of locations stood up or repaired. Conservatively that is 34 to 66 hours of hands-on admin time saved, and it leaves out the finding work the tools now do in under a minute: checking every location against the org chart, or scanning the full user list for blank fields. A later performance pass cut a full approval-chain check from 4.6 minutes to 35 seconds with identical results, by reusing each tool's Coupa connection and pulling only the fields it needs — one PO search dropped from 17 MB to 2 KB.",
+      "stack": ["Local web app", "Coupa API", "Scoped service logins", "Preview-and-confirm writes", "Shared activity log"],
+      "featured": false
     }
   ]
 }
